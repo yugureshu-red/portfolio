@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/styles.css?v=20">
+  <link rel="stylesheet" href="../assets/styles.css?v=21">
 </head>
 <body>
 <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -36,7 +36,7 @@
       <a class="icon-btn" href="https://t.me/yugureshu" target="_blank" rel="noopener" aria-label="Написать в Telegram">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 3.6 2.9 10.7c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4ZM8.6 13.4l9.2-5.8c.5-.3.9-.1.5.2l-7.6 6.9-.3 3.2-1.8-4.5Z"/></svg>
       </a>
-      <a class="btn btn-sm" href="../assets/Aleksei_Shuklin_Senior_Product_Designer.pdf" download>CV · PDF</a>
+      <a class="btn btn-sm" href="https://raw.githubusercontent.com/yugureshu-red/portfolio/c5a006a2e2c97da75aad34ef546fbc9c8bec1e93/assets/%21Aleksei_Shuklin_Product_Designer.pdf" download>CV · PDF</a>
     </div>
   </div>
 </header>
@@ -46,8 +46,8 @@
     <div class="wrap">
       <a class="back" href="../index.html#cases">← Все кейсы</a>
       <p class="eyebrow"><b>Северсталь</b> · MES · металлургическое производство</p>
-      <h1>MES «Северсталь-метиз»: редизайн системы управления производством без остановки цеха</h1>
-      <p class="lead">Через эту систему операторы, мастера и технологи ведут выпуск метизной продукции: задания, выработку, простои. Задача звучала так: «чтобы стало лучше, но ничего не сломалось». Система работает непрерывно вместе с производством. Ею пользуются 1500+ рабочих на двух площадках, поэтому переключить всё одним релизом было нельзя.</p>
+      <h1>Как мы обновляли MES «Северсталь-метиз» без остановки цеха</h1>
+      <p class="lead">Оператор подходит к терминалу на несколько секунд. За это время ему нужно увидеть, какой блок остановился, и вернуться к агрегату.</p>
 
       <dl class="meta">
         <div><dt>Роль</dt><dd>Ведущий дизайнер, руководил двумя дизайнерами</dd></div>
@@ -57,19 +57,22 @@
         <div><dt>Пользователи</dt><dd>1500+ рабочих, 2 площадки</dd></div>
       </dl>
 
-      <div class="tldr" id="tldr">
-        <div class="tldr-head"><span class="eyebrow">Коротко — за 30 секунд</span><span class="eyebrow">TL;DR</span></div>
-        <div class="tldr-grid">
-          <div><h3>Контекст</h3><p>MES состоит из множества модулей, связанных с другими системами предприятия. Устаревшие компоненты, разная логика в каждом модуле, нет единого плана проекта.</p></div>
-          <div><h3>Моя роль</h3><p>Интервью с мастерами, тесты сценариев до разработки, CJM и роадмап, дизайн-система, сценарии для десктопа, мобильного и терминала. Руководил двумя дизайнерами.</p></div>
-          <div><h3>Ключевое решение</h3><p><strong>Редизайн по модулям, а не «большим взрывом»,</strong> и один интерфейс с режимами плотности для мастера за компьютером и оператора у терминала.</p></div>
-          <div><h3>Результат</h3><p><strong>−31%</strong> времени рабочих в системе, документооборот <strong>в 3 раза</strong> быстрее, доступность системы <strong>7,2 → 8,6</strong> из 10.</p></div>
-        </div>
-      </div>
-
       <figure class="cover">
         <img src="../assets/img/mes/cover.jpg" alt="Экран операции «Патентирование» на мониторе: плитки блоков агрегата, окрашенные по статусу" width="2400" height="1799">
       </figure>
+
+      <section class="tldr" id="tldr" aria-labelledby="mes-summary-title">
+        <h2 class="tldr-head" id="mes-summary-title"><span class="eyebrow">Коротко — за 30 секунд</span><span class="eyebrow">TL;DR</span></h2>
+        <div class="tldr-grid">
+          <div><h3>Контекст</h3><p>На двух площадках 1500+ рабочих используют MES для учёта выработки и простоев. Производство работает круглосуточно.</p></div>
+          <div><h3>Проблема</h3><p>При простое MES требовала сразу назвать причину. Чтобы продолжить смену, оператор выбирал первый пункт. В учёт попадала ошибка.</p></div>
+          <div><h3>Роль</h3><p>Я руководил двумя дизайнерами. Вместе с аналитиком провёл 12 интервью с мастерами и ввёл проверку прототипов до разработки.</p></div>
+          <div><h3>Решение</h3><p>Разделили регистрацию простоя и уточнение причины. На терминале расположили блоки как на агрегате, а остановленный блок выделили штриховкой.</p></div>
+          <div><h3>Результат</h3><p>Оператор видит место остановки и может уточнить причину позже. В тестах операторы находили нужный блок быстрее, чем в таблице.</p></div>
+        </div>
+      </section>
+
+
     </div>
   </section>
 
@@ -92,24 +95,24 @@
         <h2>Что изменилось и как это измерено</h2>
         <div class="metrics">
           <article class="metric">
-            <div class="value">−31%</div>
-            <p class="label">времени взаимодействия рабочих с системой</p>
-            <dl><div><dt>Запрос бизнеса</dt><dd>Сократить время взаимодействия рабочих с системой — первая цель проекта.</dd></div><div><dt>Ограничение</dt><dd>Снимать метрики прямо в системе было нельзя: жёсткие требования службы безопасности.</dd></div></dl>
-          </article>
-          <article class="metric">
-            <div class="value">×3</div>
-            <p class="label">быстрее документооборот персонала</p>
-            <dl><div><dt>Что сделали</dt><dd>10 новых сценариев на основе разбора рабочих процессов.</dd></div></dl>
-          </article>
-          <article class="metric">
             <div class="value">7,2<span class="to">→</span>8,6<small>/10</small></div>
-            <p class="label">оценка доступности системы</p>
+            <p class="label">оценка доступности MES пользователями</p>
             <dl><div><dt>Как мерили</dt><dd>Ежегодный опрос пользователей MES, оценка от 1 до 10.</dd></div></dl>
           </article>
           <article class="metric">
             <div class="value">6,7<span class="to">→</span>7,6<small>/10</small></div>
             <p class="label">оценка стабильности системы</p>
             <dl><div><dt>Как мерили</dt><dd>Аудит продукта.</dd></div><div><dt>Вклад дизайна</dt><dd>Упрощённые сценарии, обработка ошибок и состояния интерфейса.</dd></div></dl>
+          </article>
+          <article class="metric">
+            <div class="value">−31%</div>
+            <p class="label">времени взаимодействия рабочих с системой</p>
+            <dl><div><dt>Цель проекта</dt><dd>Сократить время взаимодействия рабочих с системой — первая цель проекта.</dd></div><div><dt>Ограничение</dt><dd>Служба безопасности ограничивала сбор телеметрии. База сравнения и способ расчёта 31% в материалах кейса не указаны.</dd></div></dl>
+          </article>
+          <article class="metric">
+            <div class="value">×3</div>
+            <p class="label">быстрее документооборот персонала</p>
+            <dl><div><dt>Что сделали</dt><dd>10 новых сценариев на основе разбора рабочих процессов.</dd></div><div><dt>Границы оценки</dt><dd>Исходное время, итоговое время и состав сравниваемых документов в материалах кейса не указаны.</dd></div></dl>
           </article>
           <article class="metric">
             <div class="value">−15%</div>
@@ -333,7 +336,7 @@
           <a class="btn" href="mailto:redhead-ka@yandex.ru">redhead-ka@yandex.ru</a>
         </div>
         <ul class="chips center">
-          <li><a class="chip" href="../assets/Aleksei_Shuklin_Senior_Product_Designer.pdf" download>Резюме · PDF</a></li>
+          <li><a class="chip" href="https://raw.githubusercontent.com/yugureshu-red/portfolio/c5a006a2e2c97da75aad34ef546fbc9c8bec1e93/assets/%21Aleksei_Shuklin_Product_Designer.pdf" download>Резюме · PDF</a></li>
           <li><a class="chip" href="https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9-%D1%88%D1%83%D0%BA%D0%BB%D0%B8%D0%BD-abb809121/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
           <li><a class="chip" href="../index.html#cases">Все кейсы</a></li>
         </ul>
