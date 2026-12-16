@@ -82,6 +82,7 @@ export type GlassFolderProps = {
   /** The folder's contents. Read once; after that the folder owns the list. */
   files?: FolderFile[]
   /** `add` drops new files in, `more` opens a menu, `none` hides the key. */
+  preview?: boolean
   action?: "add" | "more" | "none"
   /** What `add` puts in the folder. Return nothing for an "Untitled" sheet. */
   onAdd?: (files: FolderFile[]) => FolderFile | void
@@ -535,6 +536,7 @@ export default function GlassFolder({
   seed = 3,
   image,
   files: initialFiles = SAMPLE_FILES,
+  preview = false,
   action = "add",
   onAdd,
   onFilesChange,
@@ -714,6 +716,7 @@ export default function GlassFolder({
       ref={rootRef}
       className={"gf-root" + (className ? " " + className : "")}
       data-tone={tone}
+      aria-hidden={preview || undefined}
       data-open={open || undefined}
       data-entered={entered || undefined}
       data-place={labelPlacement}
@@ -755,7 +758,7 @@ export default function GlassFolder({
               </defs>
               <path d={FRONT_PATH} stroke={"url(#gf-rim-" + uid + ")"} />
             </svg>
-            <button
+            {!preview && <button
               ref={hitRef}
               type="button"
               className="gf-hit"
@@ -765,7 +768,7 @@ export default function GlassFolder({
                 setMenuOpen(false)
                 setOpen(!open)
               }}
-            />
+            />}
             <div className="gf-label">
               <span className="gf-title">{label}</span>
               <span className="gf-meta" key={metaLine}>
@@ -825,7 +828,7 @@ export default function GlassFolder({
               }
               return (
                 <div key={id} role="listitem" className="gf-sheet-slot">
-                  {file.href ? (
+                  {preview ? <div {...common}>{inner}</div> : file.href ? (
                     <a {...common} tabIndex={open ? 0 : -1} href={file.href} onClick={() => onFileSelect?.(file, start + v)}>
                       {inner}
                     </a>
