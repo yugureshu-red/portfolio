@@ -16,9 +16,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css?v=21">
+  <link rel="stylesheet" href="assets/reveal.css">
+<link rel="stylesheet" href="assets/folders.css">
 </head>
 <body class="has-bg">
-<canvas class="bg-canvas" aria-hidden="true"></canvas>
+
 <a class="skip-link" href="#main">Перейти к содержимому</a>
 
 <header class="site-header">
@@ -45,11 +47,16 @@
 <main id="main">
 
   <!-- ============ HERO ============ -->
-  <section class="hero">
-    <div class="wrap">
+  <section class="hero" aria-label="О дизайнере">
+    <div class="stage">
+    <canvas aria-hidden="true"></canvas>
+    <div class="wrap before">
       <img class="avatar" src="assets/img/portrait.jpg" alt="Алексей Шуклин" width="600" height="800" fetchpriority="high">
       <p class="who">Алексей Шуклин · <b>Senior Product Designer</b></p>
       <h1><span class="dim">Проектирую рабочие системы</span> для производства и разработчиков</h1>
+      <a class="btn shortcut" href="#cases">Смотреть кейсы <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="wrap after">
       <p class="sub">Вёл редизайн MES «Северстали» для 1500+ рабочих. В Яндексе проектировал инструменты для портала, которым пользуются 11 000+ разработчиков.</p>
       <ul class="chips center" aria-label="Коротко обо мне">
         <li class="chip solid">Яндекс</li>
@@ -63,6 +70,7 @@
       </div>
       <div class="status"><span class="dot" aria-hidden="true"></span><span>Открыт к предложениям: <b>Senior Product Designer</b></span></div>
     </div>
+    </div>
   </section>
 
 
@@ -72,69 +80,69 @@
       <div class="sec-head">
         <p class="eyebrow">Кейсы</p>
         <h2 id="cases-title">Четыре продукта. У каждого — цифры.</h2>
-        <p>В каждом кейсе: исследование, ход мысли, отвергнутые варианты и то, что я сделал бы иначе.</p>
+        <p>Раскройте папку, чтобы перейти к разделу, или нажмите на название, чтобы прочитать кейс целиком.</p>
       </div>
 
       <div class="tiles two cases">
-        <a class="tile case reveal" href="cases/tasklets.html">
+        <article class="project"><div class="folder"><a href="cases/tasklets.html"><div class="plate">
+            <img src="assets/img/home/tasklets.jpg" alt="Список тасклетов в портале разработчика Arcanum" width="1600" height="1000" loading="lazy">
+          </div>
+        </a></div>
           <div class="case-top">
             <p class="case-meta"><b>Яндекс</b><span>2025</span><span>Дизайнер продукта</span></p>
-            <h3>Tasklets в Arcanum</h3>
+            <h3><a href="cases/tasklets.html">Tasklets в Arcanum <span aria-hidden="true">↗</span></a></h3>
             <p class="one">Сервисом пользуются 11 000+ разработчиков. Тепловая карта и 36 интервью показали, что сценарий начинается не с того экрана.</p>
             <div class="nums">
               <div class="num-tile"><b>−2 клика</b><span>в главном сценарии для 96%</span></div>
-              <div class="num-tile"><b>3–10 с</b><span>экономии на каждом запуске</span></div>
+              <div class="num-tile"><b>3–10 с</b><span>расчётная экономия за проверку</span></div>
             </div>
           </div>
-          <div class="plate">
-            <img src="assets/img/home/tasklets.jpg" alt="Список тасклетов в портале разработчика Arcanum" width="1600" height="1000" loading="lazy">
-          </div>
-        </a>
+          </article>
 
-        <a class="tile case reveal" href="cases/mes.html">
+        <article class="project"><div class="folder"><a href="cases/mes.html"><div class="plate">
+            <img src="assets/img/mes-case/cover.webp" alt="Обзор смены в MES «Северсталь-метиз»" width="1440" height="960" loading="lazy">
+          </div>
+        </a></div>
           <div class="case-top">
             <p class="case-meta"><b>Северсталь</b><span>2024–2025</span><span>Ведущий дизайнер</span></p>
-            <h3>MES «Северсталь-метиз»</h3>
+            <h3><a href="cases/mes.html">MES «Северсталь-метиз» <span aria-hidden="true">↗</span></a></h3>
             <p class="one">Руководил двумя дизайнерами, составил план обновления MES и ввёл тесты с рабочими до разработки.</p>
             <div class="nums">
               <div class="num-tile"><b>1500+</b><span>рабочих на двух площадках</span></div>
               <div class="num-tile"><b>7,2 → 8,6</b><span>из 10 за доступность MES в ежегодном опросе</span></div>
             </div>
           </div>
-          <div class="plate">
-            <img src="assets/img/mes-case/cover.webp" alt="Обзор смены в MES «Северсталь-метиз»" width="1440" height="960" loading="lazy">
-          </div>
-        </a>
+          </article>
 
-        <a class="tile case reveal" href="cases/allforms.html">
+        <article class="project"><div class="folder"><a href="cases/allforms.html"><div class="plate">
+            <img src="assets/img/home/allforms.jpg" alt="Список опросов в платформе AllForms" width="1600" height="900" loading="lazy">
+          </div>
+        </a></div>
           <div class="case-top">
             <p class="case-meta"><b>Северсталь</b><span>2024–2025</span><span>Дизайнер продукта</span></p>
-            <h3>AllForms</h3>
+            <h3><a href="cases/allforms.html">AllForms <span aria-hidden="true">↗</span></a></h3>
             <p class="one">Платформа опросов заменила Google Forms в холдинге. Фичи выбирал по интервью, а не по громкости запроса.</p>
             <div class="nums">
               <div class="num-tile"><b>−30%</b><span>времени на создание опроса</span></div>
               <div class="num-tile"><b>80%</b><span>авторов довольны конструктором</span></div>
             </div>
           </div>
-          <div class="plate">
-            <img src="assets/img/home/allforms.jpg" alt="Список опросов в платформе AllForms" width="1600" height="900" loading="lazy">
-          </div>
-        </a>
+          </article>
 
-        <a class="tile case reveal" href="cases/marketplace.html">
+        <article class="project"><div class="folder"><a href="cases/marketplace.html"><div class="plate">
+            <img src="assets/img/home/market.jpg" alt="Главная страница площадки продажи складских остатков «Северстали»" width="1600" height="900" loading="lazy">
+          </div>
+        </a></div>
           <div class="case-top">
             <p class="case-meta"><b>Северсталь</b><span>2024–2025</span><span>Дизайнер продукта</span></p>
-            <h3>Продажа складских остатков</h3>
+            <h3><a href="cases/marketplace.html">Продажа складских остатков <span aria-hidden="true">↗</span></a></h3>
             <p class="one">Покупатели звонили менеджеру вместо покупки на сайте. 63 интервью показали, почему.</p>
             <div class="nums">
               <div class="num-tile"><b>+48%</b><span>продаж год к году</span></div>
               <div class="num-tile"><b>10 мин</b><span>на задачу вместо 2,5 часов</span></div>
             </div>
           </div>
-          <div class="plate">
-            <img src="assets/img/home/market.jpg" alt="Главная страница площадки продажи складских остатков «Северстали»" width="1600" height="900" loading="lazy">
-          </div>
-        </a>
+          </article>
       </div>
     </div>
   </section>
@@ -268,7 +276,8 @@
   </div>
 </footer>
 
-<script src="assets/ribbons.js?v=4"></script>
+<script src="assets/reveal.js"></script>
 <script src="assets/main.js?v=4"></script>
+<script src="assets/folders.js"></script>
 </body>
 </html>

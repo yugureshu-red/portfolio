@@ -397,6 +397,4 @@ a.chip:hover { background: var(--surface-2); color: var(--ink); }
 .js .reveal.is-in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
 
-/* Фон главной: волновая лента на canvas */
-.bg-canvas { position: fixed; inset: 0; z-index: -1; display: block; pointer-events: none; }
 body.has-bg { background: transparent; }
