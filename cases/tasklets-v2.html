@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Редизайн Tasklets для Arcanum · Алексей Шуклин</title>
+  <meta name="description" content="Как я провёл 36 интервью, выбрал стартовый экран Tasklets и сократил путь к запускам на два клика.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Редизайн Tasklets для Arcanum">
+  <meta property="og:description" content="Как я провёл 36 интервью, выбрал стартовый экран Tasklets и сократил путь к запускам на два клика.">
+  <meta property="og:image" content="../assets/img/tasklets/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2316161a'/%3E%3Cpath d='M4 28 28 4' stroke='%23ff6a2b' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../assets/styles.css?v=21">
+  <link rel="stylesheet" href="../assets/mes-case.css">
+  <link rel="stylesheet" href="../assets/tasklets-case.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="me" href="../index.html" aria-label="Алексей Шуклин — на главную">
+      <img src="../assets/img/portrait.jpg" alt="" width="32" height="32">
+      <strong>Алексей Шуклин</strong><span>Senior Product Designer</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="../index.html#cases">Кейсы</a>
+      <a href="../index.html#approach">Подход</a>
+      <a href="../index.html#leadership">Лидерство</a>
+      <a href="../index.html#experience">Опыт</a>
+    </nav>
+    <div class="header-cta">
+      <a class="icon-btn" href="https://t.me/yugureshu" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 3.6 2.9 10.7c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.1.9.8.9.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.5-1.4ZM8.6 13.4l9.2-5.8c.5-.3.9-.1.5.2l-7.6 6.9-.3 3.2-1.8-4.5Z"/></svg>
+      </a>
+      <a class="btn btn-sm" href="../assets/%21Aleksei_Shuklin_Product_Designer.pdf" download>CV · PDF</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="case-links">
+      <a class="back" href="../index.html#cases">← Все кейсы</a>
+      <a href="tasklets.html">Предыдущая версия</a>
+    </div>
+
+    <section class="intro" id="context" aria-labelledby="case-name">
+      <div class="intro-copy">
+        <p class="kicker">01 / Контекст · Яндекс · DevTools</p>
+        <h1 id="case-name">Редизайн Tasklets<br>для Arcanum</h1>
+        <p>В Tasklets разработчики Яндекса запускают код в фоновом режиме. Когда команда переносила сервис в портал Arcanum, я отвечал за навигацию, список запусков и экран с логами.</p>
+        <div class="btn-row">
+          <a href="#role" class="btn btn-primary">Мой вклад <span aria-hidden="true">↓</span></a>
+          <a href="#desktop" class="btn">К макетам <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <a class="shot task-cover" href="../assets/img/tasklets/cover.jpg" data-size="2400" aria-label="Увеличить обложку Tasklets">
+        <img src="../assets/img/tasklets/cover.jpg" width="2400" height="1825" alt="Каталог Tasklets в Arcanum на мониторе" fetchpriority="high">
+      </a>
+    </section>
+    <dl class="facts">
+      <div><dt>Моя роль</dt><dd>Дизайнер продукта</dd></div>
+      <div><dt>Команда</dt><dd>10+ человек</dd></div>
+      <div><dt>Аудитория</dt><dd>11 000+ разработчиков</dd></div>
+      <div><dt>Период</dt><dd>Сентябрь — декабрь 2025</dd></div>
+    </dl>
+
+    <section class="chapter" id="problem" aria-labelledby="problem-title">
+      <p class="kicker">02 / Проблема</p>
+      <div class="split">
+        <h2 id="problem-title">Зачем открывать обзор, если нужен последний запуск?</h2>
+        <div>
+          <p>Разработчик отправляет задачу на выполнение и возвращается в Tasklets за результатом. Прошёл ли запуск? Если нет, где произошёл сбой? За день эти вопросы возникают по несколько раз.</p>
+          <p>Сервис каждый раз открывал обзор. Чтобы проверить статус, приходилось переходить к своему тасклету и искать историю запусков. При сбое предстояло ещё пролистать служебные поля, чтобы добраться до лога с ошибкой.</p>
+        </div>
+      </div>
+      <div class="finding">
+        <strong>96%</strong>
+        <div>
+          <h3>сессий начинались одинаково</h3>
+          <p>На тепловой карте я увидел, что почти все уходили с обзора к запускам. На интервью я выяснил, зачем разработчики возвращались в сервис. Им нужен был результат последнего запуска своего тасклета.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="role" aria-labelledby="role-title">
+      <p class="kicker">03 / Моя роль</p>
+      <div class="split">
+        <h2 id="role-title">Как я выбрал стартовый экран</h2>
+        <div>
+          <p>Самый быстрый способ перенести сервис в Arcanum — сохранить прежнюю навигацию. Я предложил сначала выяснить, какие шаги нужны разработчикам. При переезде люди и так ждали перемен, поэтому мы могли пересмотреть весь путь к результату.</p>
+          <p>Я работал с продактами, аналитиками, архитекторами и разработчиками. На мне были исследование, выбор сценариев для редизайна и проверка прототипа.</p>
+        </div>
+      </div>
+      <div class="responsibilities">
+        <article>
+          <h3>Провёл 36 интервью</h3>
+          <p>Я сопоставил рассказы разработчиков с тепловой картой и метриками. Выделил две связанные задачи. Сначала человек проверяет статус запуска, а при сбое сразу ищет причину в логе.</p>
+        </article>
+        <article>
+          <h3>Проверил 7 гипотез</h3>
+          <p>По результатам интервью расставил задачи в бэклоге. В первую очередь занялся входом в сервис и экраном ошибки. Собрал прототип и проверил с разработчиками, как они находят свои запуски.</p>
+        </article>
+        <article>
+          <h3>Изучил интерфейс портала</h3>
+          <p>Сравнил, как устроены таблицы, фильтры и вкладки в Tasklets и в других сервисах Arcanum. При проектировании каталога опирался на то, как разработчики уже привыкли работать с проектами на портале.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter" id="solution" aria-labelledby="solution-title">
+      <p class="kicker">04 / Решение</p>
+      <div class="split">
+        <h2 id="solution-title">Сразу к запускам, оттуда — к логу</h2>
+        <div>
+          <p>Я рассмотрел два варианта. Можно было добавить на обзор ярлык «Последние запуски». Это сохранило бы привычный экран, но каждый раз разработчику пришлось бы нажимать на ярлык.</p>
+          <p>Я предложил сразу открывать вкладку Execution. Обзор перенёс на соседнюю вкладку. Для остальных 4%, которым нужен обзор, это означало дополнительный клик при первом входе. Поэтому сервис запоминает последнюю открытую вкладку.</p>
+        </div>
+      </div>
+      <div class="sequence" data-sequence id="desktop">
+        <div class="choices" role="group" aria-label="Исходные макеты Tasklets" hidden>
+          <button type="button" aria-controls="runs" aria-pressed="true">Запуски</button>
+          <button type="button" aria-controls="list" aria-pressed="false">Каталог</button>
+          <button type="button" aria-controls="logs" aria-pressed="false">Логи</button>
+        </div>
+        <figure id="runs">
+          <a class="shot" href="../assets/img/tasklets/runs.jpg" data-size="2400" aria-label="Увеличить список запусков">
+            <img src="../assets/img/tasklets/runs.jpg" width="2400" height="1350" loading="lazy" alt="Во вкладке Execution видны идентификаторы запусков, статусы Crashed и Success, авторы, метки и продолжительность.">
+          </a>
+          <figcaption>
+            <h3>Статус рядом с ID</h3>
+            <p>Я поставил статус во вторую колонку и подписал оба состояния. Даже без цвета видно, какой запуск завершился успешно, а какой упал. По ID разработчик открывает лог. Метки, сборки, документация и статистика доступны на соседних вкладках.</p>
+          </figcaption>
+        </figure>
+        <figure id="list">
+          <a class="shot" href="../assets/img/tasklets/list.jpg" data-size="2400" aria-label="Увеличить каталог тасклетов">
+            <img src="../assets/img/tasklets/list.jpg" width="2400" height="1500" loading="lazy" alt="Tasklets в боковом меню Arcanum рядом с Code и CI. В каталоге тасклеты сгруппированы по проектам.">
+          </a>
+          <figcaption>
+            <h3>Каталог по проектам</h3>
+            <p>Я разместил Tasklets в боковом меню рядом с Code и CI. В каталоге сгруппировал тасклеты по проектам. Дерево папок, таблица и фильтры работают так же, как в остальных сервисах Arcanum.</p>
+          </figcaption>
+        </figure>
+        <figure id="logs">
+          <a class="shot" href="../assets/img/tasklets/execution.jpg" data-size="1600" aria-label="Увеличить варианты экрана запуска и лога">
+            <img src="../assets/img/tasklets/execution.jpg" width="1600" height="2740" loading="lazy" alt="Варианты экрана запуска. Сверху показан успешный сценарий, снизу — сбой и сообщение об ошибке над служебными полями.">
+          </a>
+          <figcaption>
+            <h3>Причина сбоя без прокрутки</h3>
+            <p>Я проработал два состояния одного экрана. При успешном запуске можно сразу посмотреть результат. При сбое я поднял сообщение об ошибке в начало страницы. Служебные параметры свернул, чтобы разработчик мог раскрыть их, когда понадобится сверить детали с логом.</p>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="adoption">
+        <h3>Что изменилось для постоянных пользователей</h3>
+        <p>У постоянных пользователей уже сложились привычки, и часть действий в Tasklets им пришлось освоить заново. Я выбрал правила Arcanum, потому что разработчики проводили в портале большую часть дня. Команда заранее рассказала об изменениях в каналах сервиса.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="results" aria-labelledby="result-title">
+      <p class="kicker">05 / Результат</p>
+      <h2 id="result-title">Путь к последнему запуску стал короче</h2>
+      <div class="outcomes">
+        <div>
+          <strong>−2 клика</strong>
+          <p>Я убрал два перехода между входом в Tasklets и списком запусков. Теперь в самом частом сценарии разработчик сразу видит статус и может открыть лог по ID.</p>
+        </div>
+        <div>
+          <strong>3–10 секунд</strong>
+          <p>Так я оценил экономию времени за одну проверку по двум убранным переходам. Сколько секунд разработчики экономят на практике, мы не измеряли.</p>
+        </div>
+      </div>
+      <div class="split follow-up">
+        <h3>Что я бы проверил после запуска</h3>
+        <div>
+          <p>Я бы измерил время от входа в сервис до момента, когда разработчик видит статус. Для неудачного запуска добавил бы второй замер — сколько времени уходит на поиск причины сбоя.</p>
+          <p>Отдельно поговорил бы с теми, кто начинает работу с обзора. После переезда я не проверил, помогает ли им запоминание последней вкладки.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="more" aria-label="Другие кейсы">
+      <h2>Другие кейсы</h2>
+        <div class="next" style="margin-top:16px">
+          <a href="marketplace.html"><img src="../assets/img/home/market.jpg" alt="" width="1600" height="900" loading="lazy"><span class="eyebrow">Северсталь · E-commerce</span><b>Продажа складских остатков</b><span class="m">+48% продаж год к году</span></a>
+          <a href="mes.html"><img src="../assets/img/mes-case/cover.webp" alt="" width="1440" height="960" loading="lazy"><span class="eyebrow">Северсталь · MES</span><b>MES «Северсталь-метиз»</b><span class="m">Редизайн системы для 1 500+ рабочих</span></a>
+          <a href="allforms.html"><img src="../assets/img/home/allforms.jpg" alt="" width="1600" height="900" loading="lazy"><span class="eyebrow">Северсталь · платформа</span><b>AllForms</b><span class="m">−30% времени на создание опроса</span></a>
+        </div>
+    </section>
+  </div>
+  <dialog id="viewer" aria-label="Просмотр макетов">
+    <div class="tools">
+      <button type="button" data-prev aria-label="Предыдущий макет">←</button>
+      <span aria-live="polite"></span>
+      <button type="button" data-next aria-label="Следующий макет">→</button>
+      <button type="button" data-zoom>1:1</button>
+      <button type="button" data-close>Закрыть</button>
+    </div>
+    <div class="canvas" tabindex="0" aria-label="Область просмотра"><img alt=""></div>
+  </dialog>
+
+  <section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="tile">
+        <p class="eyebrow" style="margin-bottom:16px">Контакты</p>
+        <h2 id="contact-title">Делаете инструменты для разработчиков?</h2>
+        <p class="sub">Ищу роль Senior Product Designer. Расскажу на звонке, как считал эффект и что не вошло в кейс.</p>
+        <div class="btn-row center">
+          <a class="btn btn-primary" href="https://t.me/yugureshu" target="_blank" rel="noopener">Написать в Telegram <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn" href="mailto:redhead-ka@yandex.ru">redhead-ka@yandex.ru</a>
+        </div>
+        <ul class="chips center">
+          <li><a class="chip" href="../assets/%21Aleksei_Shuklin_Product_Designer.pdf" download>Резюме · PDF</a></li>
+          <li><a class="chip" href="https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9-%D1%88%D1%83%D0%BA%D0%BB%D0%B8%D0%BD-abb809121/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a class="chip" href="../index.html#cases">Все кейсы</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Алексей Шуклин</span>
+    <span>Москва · <span data-clock>--:--</span></span>
+  </div>
+</footer>
+
+<script src="../assets/main.js?v=4"></script>
+<script src="../assets/mes-case.js"></script>
+</body>
+</html>
