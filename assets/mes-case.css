@@ -191,3 +191,25 @@ html:has(#viewer[open]) { overflow: hidden; }
   .intro-copy .btn-row .btn { padding-inline: 11px; }
   .intro-copy .btn-row span { display: none; }
 }
+
+/* MES — частичный выпуск */
+.strand {display:grid;grid-template-columns: 41% 1fr;gap:6%;align-items:center}
+.strand h2,#validation h2 {margin-bottom:32px}
+.phones {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);align-items:start}
+.phones .shot {border-radius:clamp(18px,2vw,32px);overflow:hidden}
+.phones img {display:block}
+.phones figcaption {margin-top:16px;font-size:16px;line-height:1.4;color:var(--ink-2);text-align:center}
+.guard {margin-top:clamp(52px,6vw,88px);border-top:1px solid #ffffff30;padding-top:40px}
+.trio {grid-template-columns:repeat(3,minmax(0,1fr));max-width:960px;margin:auto}
+.chapter .audit-note {margin-top:40px;text-align:center;font-size:16px}
+@media(max-width:900px){
+ .strand {grid-template-columns:1fr;gap:28px}
+ .strand .phones {width:min(100%,600px);margin:auto}
+}
+@media(max-width:680px){
+ .phones,.strand .phones {grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(76%,285px);overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 6px 16px;scrollbar-color:#b9bac1 #292a2e}
+ .phones figure {scroll-snap-align:center}
+ .phones figure:first-child {scroll-snap-align:start}
+ .phones figure:last-child {scroll-snap-align:end}
+ .guard {gap:4px}
+}
