@@ -1,8 +1,10 @@
-.intro {grid-template-columns:46% 54%;padding-right:clamp(22px,2.4vw,36px);gap:0}
-.intro-copy {padding-right:clamp(22px,2.75vw,40px)}
-.intro-copy p:not(.kicker) {margin-right:0}
-.intro h1 {font-size:clamp(40px,4.35vw,58px)}
-.intro .shot {border-radius:var(--radius)}
+@media(min-width:1024px){
+  .intro {grid-template-columns:47% 53%;--cover-ratio: 1.55}
+}
+.intro > .shot > img {object-position:67% center}
+@media(min-width:1141px){
+  .intro h1 {font-size:min(4.35vw,58px)}
+}
 .facts {grid-template-columns:1fr .75fr 1.4fr 1fr}
 #role,.chapter {scroll-margin-top:-32px}
 .division,.market-step {margin-top:clamp(52px,6vw,84px);padding-top:clamp(38px,4vw,58px);border-top:1px solid #ffffff26}
@@ -27,15 +29,12 @@
   .intro-copy .btn-row .btn {padding:0 16px}
 }
 @media(max-width:890px){
-  .intro {grid-template-columns:1fr;padding:0;gap:28px}
   .intro h1 {font-size:clamp(32px,7vw,52px)}
-  .intro .shot {margin:0 28px 28px}
   .outcomes,.market-step,.market-store figcaption {grid-template-columns:1fr;gap:16px}
   .market-step>div {position:static;padding:0}
   .market-step figure {max-width:610px;justify-self:center}
 }
 @media(max-width:680px){
-  .intro .shot {margin:0 18px 18px;border-radius:var(--r-sm)}
   .intro h1 {font-size:clamp(29px,8.5vw,40px)}
   .facts {gap:20px 14px;margin-top:26px}
   .facts dd {font-size:17px}

@@ -1,7 +1,7 @@
-.intro {grid-template-columns: 48% 52%;padding-right:clamp(20px,2.4vw,36px);gap:0}
-.intro-copy {padding-right:clamp(20px,3vw,44px)}
-.intro-copy p:not(.kicker) {margin-right:0}
-.intro .shot {border-radius:var(--radius)}
+@media(min-width:1024px){
+  .intro {grid-template-columns:48% 52%}
+  .intro h1 {font-size:min(3.75vw,46px)}
+}
 .shot img {display:block}
 .facts {grid-template-columns:1fr .8fr 1.15fr 1fr}
 #role,.chapter {scroll-margin-top:-32px}
@@ -32,8 +32,6 @@
  .intro-copy .btn-row .btn {padding:0 16px}
 }
 @media(max-width:890px){
- .intro {grid-template-columns:1fr;padding:0;gap:28px}
- .intro .shot {margin:0 28px 28px}
  .af-builder figcaption {grid-template-columns:1fr;gap:6px}
  .af-numbers {grid-template-columns:repeat(3,minmax(0,1fr))}
  .af-numbers article {padding:20px}
@@ -41,7 +39,6 @@
  .af-report>div {position:static}
 }
 @media(max-width:680px){
- .intro .shot {margin:0 18px 18px;border-radius:var(--r-sm)}
  .facts {gap:20px 14px;margin-top:26px}
  .facts dd {font-size:17px}
  .af-report,.af-pair,.af-numbers {grid-template-columns:1fr;gap:24px}
