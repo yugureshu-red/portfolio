@@ -5,9 +5,9 @@
 .project .num-tile span {color:#cccbd1;font-size:15px}
 .project .num-tile {background:#19191c;padding:16px 14px}
 .project .gf-root {font-family:var(--font)}
-.project .gf-label {max-width:245px}
-.project .gf-title {font-size:24px;letter-spacing:-.04em;font-weight:600}
-.project .gf-meta {font:500 14px var(--font);letter-spacing:0;color:inherit}
+.project .gf-label {max-width:274px}
+.project .gf-title {font-size:27px;letter-spacing:-.045em;font-weight:600}
+.project .gf-meta {font:500 15px var(--font);letter-spacing:0;color:inherit}
 .project .gf-root[data-tone=dark] .gf-tint {background:linear-gradient(180deg,#100d1440,#100d14de)}
 .project .gf-root[data-tone=light] .gf-tint {background:linear-gradient(180deg,#ffffff22,#fff8f1ef)}
 @media(max-width:767px){#cases .cases{gap:36px}.project .case-top{width:min(100%,430px)}.project .num-tile{padding:14px 10px}.project .num-tile b{font-size:clamp(19px,5.6vw,26px)}}
@@ -25,3 +25,6 @@ a.project {position:relative;text-decoration:none;color:inherit;cursor:pointer}
  .project:hover::after {content:"";position:absolute;inset:-72px 0 0;z-index:4}
 }
 @media(max-width:767px){#cases .cases{gap:64px}}
+.project .fallback-caption {display:grid;gap:4px;padding-block:12px 20px}
+.project .fallback-caption strong {font-size:28px;letter-spacing:-.04em}
+.project .fallback-caption span {font-size:16px;color:#d0d0d4}
